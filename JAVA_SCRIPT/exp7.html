@@ -1,0 +1,28 @@
+
+<html>
+<body>
+
+<script>
+let A = new Set([1, 2, 3, 4]);
+let B = new Set([3, 4, 5, 6]);
+
+// Union
+let union = new Set([...A, ...B]);
+document.write("Union = " + [...union] + "<br>");
+
+// Intersection
+let intersection = new Set([...A].filter(x => B.has(x)));
+document.write("Intersection = " + [...intersection] + "<br>");
+
+// Difference
+let difference = new Set([...A].filter(x => !B.has(x)));
+document.write("Difference = " + [...difference] + "<br>");
+
+// Symmetric Difference
+let symDifference = new Set([...A, ...B].filter(x => A.has(x) != B.has(x)));
+document.write("Set Difference = " + [...symDifference]);
+
+</script>
+
+</body>
+</html>

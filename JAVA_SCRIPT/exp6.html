@@ -1,0 +1,31 @@
+
+<html>
+<body>
+
+<script>
+let arr = [10, 20, 30, 40, 50];
+
+document.write("Original Array = " + arr + "<br>");
+
+// Remove Element
+arr.splice(2, 1);
+document.write("After Removing = " + arr + "<br>");
+
+// Check Element
+if(arr.includes(20))
+{
+    document.write("Element Found<br>");
+}
+else
+{
+    document.write("Element Not Found<br>");
+}
+
+// Empty Array
+arr = [];
+document.write("Empty Array = " + arr);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+
+<html>
+<body>
+
+<h2>Welcome to My Home Page</h2>
+
+<p onmouseover="changeColor()" onmouseout="normalColor()">
+Move Mouse Over This Text
+</p>
+
+Enter Name: <input type="text" onfocus="focusColor()" onblur="normalColor()">
+
+<script>
+function changeColor()
+{
+    document.body.style.backgroundColor = "yellow";
+}
+
+function focusColor()
+{
+    document.body.style.backgroundColor = "lightblue";
+}
+
+function normalColor()
+{
+    document.body.style.backgroundColor = "white";
+}
+</script>
+
+</body>
+</html>

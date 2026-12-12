@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Operations</title>
+</head>
+
+<body>
+
+<script>
+let str1 = "Hello";
+let str2 = "hello";
+
+// Using ==
+if(str1 == str2)
+{
+    document.write("Strings are equal<br>");
+}
+else
+{
+    document.write("Strings are not equal<br>");
+}
+
+// Using ===
+if(str1 === str2)
+{
+    document.write("Strings are equal<br>");
+}
+else
+{
+    document.write("Strings are not equal<br>");
+}
+
+// Using localeCompare()
+let result = str1.localeCompare(str2);
+
+if(result == 0)
+{
+    document.write("Strings are equal<br>");
+}
+else
+{
+    document.write("Strings are not equal<br>");
+}
+
+// Case Insensitive Comparison
+if(str1.toLowerCase() == str2.toLowerCase())
+{
+    document.write("Strings are equal ignoring case");
+}
+else
+{
+    document.write("Strings are not equal");
+}
+
+</script>
+
+</body>
+</html>

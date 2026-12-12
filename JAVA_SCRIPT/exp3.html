@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table</title>
+</head>
+<body>
+
+<script>
+let str = "madam";
+
+// Reverse String
+let rev = str.split("").reverse().join("");
+document.write("Reverse String = " + rev + "<br>");
+
+// Replace Character
+let rep = str.replace(/a/g, "x");
+document.write("Replace Character = " + rep + "<br>");
+
+// Check Palindrome
+if(str == rev)
+{
+    document.write("Yes, String is Palindrome");
+}
+else
+{
+    document.write("No, String is not Palindrome");
+}
+
+</script>
+
+</body>
+</html>

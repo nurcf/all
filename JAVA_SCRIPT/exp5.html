@@ -1,0 +1,27 @@
+
+<html>
+<body>
+
+<h2>Countdown Timer</h2>
+
+<script>
+let count = 10;
+
+let timer = setInterval(function()
+{
+    document.getElementById("result").innerHTML = count;
+
+    count--;
+
+    if(count < 0)
+    {
+        clearInterval(timer);
+        document.getElementById("result").innerHTML = "Time Over";
+    }
+}, 1000);
+</script>
+
+<p id="result"></p>
+
+</body>
+</html>

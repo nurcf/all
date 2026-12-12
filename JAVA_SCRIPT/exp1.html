@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area Calculator</title>
+</head>
+<body>
+
+<h2>Area Calculator</h2>
+
+<h3>Triangle</h3>
+Base: <input type="number" id="b"><br><br>
+Height: <input type="number" id="h"><br><br>
+
+<h3>Rectangle</h3>
+Length: <input type="number" id="l"><br><br>
+Width: <input type="number" id="w"><br><br>
+
+<h3>Circle</h3>
+Radius: <input type="number" id="r"><br><br>
+
+<button onclick="calculate()">Calculate Area</button>
+
+<h3 id="result"></h3>
+
+<script>
+function calculate()
+{
+    let b = Number(document.getElementById("b").value);
+    let h = Number(document.getElementById("h").value);
+    let l = Number(document.getElementById("l").value);
+    let w = Number(document.getElementById("w").value);
+    let r = Number(document.getElementById("r").value);
+
+    let triangle = 0.5 * b * h;
+    let rectangle = l * w;
+    let circle = 3.14 * r * r;
+
+    document.getElementById("result").innerHTML =
+        "Area of Triangle = " + triangle + "<br>" +
+        "Area of Rectangle = " + rectangle + "<br>" +
+        "Area of Circle = " + circle;
+}
+</script>
+
+</body>
+</html>

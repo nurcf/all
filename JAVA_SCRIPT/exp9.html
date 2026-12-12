@@ -1,0 +1,79 @@
+
+<html>
+<body>
+
+<h2>Student Information Form</h2>
+
+<form onsubmit="return validate()">
+
+Name: <input type="text" id="name"><br><br>
+
+Address: <input type="text" id="address"><br><br>
+
+City: <input type="text" id="city"><br><br>
+
+State: <input type="text" id="state"><br><br>
+
+Gender:
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+<br><br>
+
+Mobile Number: <input type="text" id="mobile"><br><br>
+
+Email ID: <input type="text" id="email"><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+<p id="msg"></p>
+
+<script>
+
+function validate()
+{
+    let name = document.getElementById("name").value;
+    let address = document.getElementById("address").value;
+    let city = document.getElementById("city").value;
+    let state = document.getElementById("state").value;
+    let mobile = document.getElementById("mobile").value;
+    let email = document.getElementById("email").value;
+    let gender = document.querySelector('input[name="gender"]:checked');
+
+    if(name == "" || address == "" || city == "" || state == "" || mobile == "" || email == "" || gender == null)
+    {
+        alert("Please fill all fields");
+        return false;
+    }
+
+    if(!/^[A-Za-z ]+$/.test(name))
+    {
+        alert("Enter correct name");
+        return false;
+    }
+
+    if(!/^[0-9]{10}$/.test(mobile))
+    {
+        alert("Enter valid 10 digit mobile number");
+        return false;
+    }
+
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
+    {
+        alert("Enter valid Email ID");
+        return false;
+    }
+
+    document.body.innerHTML =
+    "<h1>Congratulations!</h1>" +
+    "<h2>Welcome " + name + "</h2>" +
+    "<h3>Student Information Submitted Successfully</h3>";
+
+    return false;
+}
+
+</script>
+
+</body>
+</html>
